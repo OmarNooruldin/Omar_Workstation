@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "HospitalApplication.Api\\HospitalApplication.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "HospitalApplication\\HospitalApplication.WebDashboard.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

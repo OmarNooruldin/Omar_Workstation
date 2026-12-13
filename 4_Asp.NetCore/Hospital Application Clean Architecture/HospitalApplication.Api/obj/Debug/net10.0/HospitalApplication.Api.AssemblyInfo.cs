@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HospitalApplication.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b459f375d8fc159b1c6018a91a6818f5c72d66d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6da45d8076d58a3a1f96804918cf1078944720a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("HospitalApplication.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HospitalApplication.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

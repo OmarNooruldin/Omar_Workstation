@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "HospitalApplication.Api.Controllers.AccountController",
+    "Method": "Login",
+    "RelativePath": "api/Account/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "HospitalApplication.Api.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "HospitalApplication.Api.Controllers.AppointmentsController",
     "Method": "GetAppointments",
     "RelativePath": "api/Appointments",
