@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:myproject/ExamplePage1.dart';
-import 'package:myproject/scafold_exapmles.dart';
+import 'package:myproject/OmarHos/Screen/LandingScreen.dart';
 
-void main() {
+
+
+  void main() {
   runApp(MyApp());
-}
+ }
 
 class MyApp extends StatelessWidget
 {
@@ -15,8 +16,7 @@ class MyApp extends StatelessWidget
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Flutter App',
-      home: Examplepages1(),
+      home: Landingscreen(),
     );
   }
 }
-
